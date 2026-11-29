@@ -1,8 +1,8 @@
 // 자동 생성 파일: tools/update_laws.py 가 매일 갱신합니다.
 window.LAW_DATA = {
- "updated": "2026-11-28",
- "from": "2026-11-25",
- "to": "2026-11-28",
+ "updated": "2026-11-29",
+ "from": "2026-11-26",
+ "to": "2026-11-29",
  "ahead": 7,
  "orgs": [
   "기후에너지환경부",
@@ -33,16 +33,7 @@ window.LAW_DATA = {
   }
  ],
  "laws": [],
- "rules": [
-  {
-   "title": "기술용역 적격심사 및 협상에 의한 낙찰자 결정기준",
-   "date": "2026-11-25",
-   "number": "65",
-   "org": "기후에너지환경부",
-   "url": "https://www.mcee.go.kr/home/web/law/read.do?menuId=71&typeCode=admrul&condition.typeCode=admrul&lawSeq=1959",
-   "firstSeen": "2026-11-27"
-  }
- ],
+ "rules": [],
  "newCount": {
   "legislative": 0,
   "administrative": 0,
