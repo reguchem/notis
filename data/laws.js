@@ -1,16 +1,49 @@
 // 자동 생성 파일: tools/update_laws.py 가 매일 갱신합니다.
 window.LAW_DATA = {
- "updated": "2026-11-29",
- "from": "2026-11-26",
- "to": "2026-11-29",
+ "updated": "2026-11-30",
+ "from": "2026-11-27",
+ "to": "2026-11-30",
  "ahead": 7,
  "orgs": [
   "기후에너지환경부",
   "화학물질안전원",
   "국립환경과학원"
  ],
- "legislative": [],
+ "legislative": [
+  {
+   "title": "전기사업법 시행규칙 일부개정령안 입법예고",
+   "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/89686",
+   "kind": "일부",
+   "org": "기후에너지환경부",
+   "lawType": "부령",
+   "field": "전기ㆍ가스",
+   "period": "2026. 11. 30. ~2027. 1. 11.",
+   "start": "2026-11-30",
+   "remain": "42일",
+   "firstSeen": "2026-11-30"
+  }
+ ],
  "administrative": [
+  {
+   "title": "정부승인차액계약 운영기준 일부개정안 행정예고",
+   "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47860",
+   "ruleType": "고시",
+   "org": "기후에너지환경부",
+   "notice": "제2026-1038호",
+   "period": "2026. 11. 30. ~ 2026. 12. 14.",
+   "start": "2026-11-30",
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "title": "지하수오염시설의 오염평가보고서 및 정화계획 작성 등에 관한 규정 제정안 행정예고",
+   "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47858",
+   "ruleType": "고시",
+   "org": "기후에너지환경부",
+   "notice": "제2026-1066호",
+   "period": "2026. 11. 30. ~ 2026. 12. 10.",
+   "start": "2026-11-30",
+   "firstSeen": "2026-11-30"
+  },
   {
    "title": "(화학물질안전원고시 제2025-9호) 일부개정안 행정예고",
    "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47844",
@@ -20,23 +53,13 @@ window.LAW_DATA = {
    "period": "2026. 11. 27. ~ 2026. 12. 16.",
    "start": "2026-11-27",
    "firstSeen": "2026-11-27"
-  },
-  {
-   "title": "배출권 유상할당 및 시장안정화 조치를 위한 배출권 추가할당에 관한 규정 일부개정고시안 행정예고",
-   "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47800",
-   "ruleType": "고시",
-   "org": "기후에너지환경부",
-   "notice": "제2026-966호",
-   "period": "2026. 11. 26. ~ 2026. 12. 16.",
-   "start": "2026-11-26",
-   "firstSeen": "2026-11-26"
   }
  ],
  "laws": [],
  "rules": [],
  "newCount": {
-  "legislative": 0,
-  "administrative": 0,
+  "legislative": 1,
+  "administrative": 2,
   "laws": 0,
   "rules": 0
  }
