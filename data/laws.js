@@ -25,6 +25,16 @@ window.LAW_DATA = {
  ],
  "administrative": [
   {
+   "title": "물관리기술 발전 및 물산업 진흥에 관한 법률에 따른 위탁업무 수행기관 등 지정 일부개정고시안 행정예고",
+   "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47886",
+   "ruleType": "고시",
+   "org": "기후에너지환경부",
+   "notice": "제2026-1079호",
+   "period": "2026. 12. 4. ~ 2026. 12. 24.",
+   "start": "2026-12-04",
+   "firstSeen": "2026-12-04"
+  },
+  {
    "title": "발전사업세부허가기준, 전기요금산정기준, 전력량계허용오차 및 전력계통운영업무에 관한 고시 일부개정안 행정예고",
    "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47880",
    "ruleType": "고시",
@@ -86,7 +96,7 @@ window.LAW_DATA = {
  ],
  "newCount": {
   "legislative": 0,
-  "administrative": 1,
+  "administrative": 2,
   "laws": 0,
   "rules": 1
  }
