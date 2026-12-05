@@ -1,8 +1,8 @@
 // 자동 생성 파일: tools/update_laws.py 가 매일 갱신합니다.
 window.LAW_DATA = {
- "updated": "2026-12-04",
- "from": "2026-12-01",
- "to": "2026-12-04",
+ "updated": "2026-12-05",
+ "from": "2026-12-02",
+ "to": "2026-12-05",
  "ahead": 7,
  "orgs": [
   "기후에너지환경부",
@@ -19,7 +19,7 @@ window.LAW_DATA = {
    "field": "환경",
    "period": "2026. 12. 3. ~2027. 1. 12.",
    "start": "2026-12-03",
-   "remain": "39일",
+   "remain": "38일",
    "firstSeen": "2026-12-03"
   }
  ],
@@ -53,51 +53,14 @@ window.LAW_DATA = {
    "period": "2026. 12. 2. ~ 2026. 12. 14.",
    "start": "2026-12-02",
    "firstSeen": "2026-12-03"
-  },
-  {
-   "title": "수처리제의 기준과 규격 및 표시기준 일부개정안 행정예고",
-   "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47870",
-   "ruleType": "고시",
-   "org": "기후에너지환경부",
-   "notice": "제2026-1063호",
-   "period": "2026. 12. 1. ~ 2026. 12. 21.",
-   "start": "2026-12-01",
-   "firstSeen": "2026-12-01"
-  },
-  {
-   "title": "잔류성유기오염물질공정시험기준고시 일부개정안 행정예고",
-   "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47816",
-   "ruleType": "고시",
-   "org": "국립환경과학원",
-   "notice": "제2026-456호",
-   "period": "2026. 12. 1. ~ 2026. 12. 21.",
-   "start": "2026-12-01",
-   "firstSeen": "2026-12-01"
   }
  ],
  "laws": [],
- "rules": [
-  {
-   "title": "수문조사시설의 설치환경 및 유지·관리와 수문자료의 품질관리기준",
-   "date": "2026-12-01",
-   "number": "2026-291",
-   "org": "기후에너지환경부",
-   "url": "https://www.mcee.go.kr/home/web/law/read.do?menuId=71&typeCode=admrul&condition.typeCode=admrul&lawSeq=1975",
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "title": "수질오염감시경보를 위한 측정소별 측정항목과 항목별 경보기준",
-   "date": "2026-12-01",
-   "number": "2026-302",
-   "org": "기후에너지환경부",
-   "url": "https://www.mcee.go.kr/home/web/law/read.do?menuId=71&typeCode=admrul&condition.typeCode=admrul&lawSeq=1974",
-   "firstSeen": "2026-12-03"
-  }
- ],
+ "rules": [],
  "newCount": {
   "legislative": 0,
-  "administrative": 2,
+  "administrative": 0,
   "laws": 0,
-  "rules": 1
+  "rules": 0
  }
 };
