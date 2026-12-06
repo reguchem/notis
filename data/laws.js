@@ -1,8 +1,8 @@
 // 자동 생성 파일: tools/update_laws.py 가 매일 갱신합니다.
 window.LAW_DATA = {
- "updated": "2026-12-05",
- "from": "2026-12-02",
- "to": "2026-12-05",
+ "updated": "2026-12-06",
+ "from": "2026-12-03",
+ "to": "2026-12-06",
  "ahead": 7,
  "orgs": [
   "기후에너지환경부",
@@ -19,7 +19,7 @@ window.LAW_DATA = {
    "field": "환경",
    "period": "2026. 12. 3. ~2027. 1. 12.",
    "start": "2026-12-03",
-   "remain": "38일",
+   "remain": "37일",
    "firstSeen": "2026-12-03"
   }
  ],
@@ -43,16 +43,6 @@ window.LAW_DATA = {
    "period": "2026. 12. 3. ~ 2026. 12. 14.",
    "start": "2026-12-03",
    "firstSeen": "2026-12-04"
-  },
-  {
-   "title": "열사용기자재의 검사 및 검사면제에 관한 기준 일부개정안 행정예고",
-   "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47872",
-   "ruleType": "고시",
-   "org": "기후에너지환경부",
-   "notice": "제2026-1071호",
-   "period": "2026. 12. 2. ~ 2026. 12. 14.",
-   "start": "2026-12-02",
-   "firstSeen": "2026-12-03"
   }
  ],
  "laws": [],
