@@ -1,8 +1,8 @@
 // 자동 생성 파일: tools/update_laws.py 가 매일 갱신합니다.
 window.LAW_DATA = {
- "updated": "2026-12-19",
- "from": "2026-12-16",
- "to": "2026-12-19",
+ "updated": "2026-12-20",
+ "from": "2026-12-17",
+ "to": "2026-12-20",
  "ahead": 7,
  "orgs": [
   "기후에너지환경부",
@@ -19,7 +19,7 @@ window.LAW_DATA = {
    "field": "환경",
    "period": "2026. 12. 18. ~2027. 1. 29.",
    "start": "2026-12-18",
-   "remain": "41일",
+   "remain": "40일",
    "firstSeen": "2026-12-19"
   },
   {
@@ -31,20 +31,8 @@ window.LAW_DATA = {
    "field": "환경",
    "period": "2026. 12. 18. ~2027. 1. 29.",
    "start": "2026-12-18",
-   "remain": "41일",
+   "remain": "40일",
    "firstSeen": "2026-12-19"
-  },
-  {
-   "title": "기후에너지환경부와 그 소속기관 직제 시행규칙 일부개정령안 입법예고",
-   "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90002",
-   "kind": "일부",
-   "org": "기후에너지환경부",
-   "lawType": "부령",
-   "field": "환경",
-   "period": "2026. 12. 16. ~2026. 12. 23.",
-   "start": "2026-12-16",
-   "remain": "4일",
-   "firstSeen": "2026-12-16"
   }
  ],
  "administrative": [
@@ -62,7 +50,7 @@ window.LAW_DATA = {
  "laws": [],
  "rules": [],
  "newCount": {
-  "legislative": 2,
+  "legislative": 0,
   "administrative": 0,
   "laws": 0,
   "rules": 0
