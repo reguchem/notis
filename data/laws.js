@@ -1,8 +1,8 @@
 // 자동 생성 파일: tools/update_laws.py 가 매일 갱신합니다.
 window.LAW_DATA = {
- "updated": "2026-12-20",
- "from": "2026-12-17",
- "to": "2026-12-20",
+ "updated": "2026-12-21",
+ "from": "2026-12-18",
+ "to": "2026-12-21",
  "ahead": 7,
  "orgs": [
   "기후에너지환경부",
@@ -19,7 +19,7 @@ window.LAW_DATA = {
    "field": "환경",
    "period": "2026. 12. 18. ~2027. 1. 29.",
    "start": "2026-12-18",
-   "remain": "40일",
+   "remain": "39일",
    "firstSeen": "2026-12-19"
   },
   {
@@ -31,27 +31,27 @@ window.LAW_DATA = {
    "field": "환경",
    "period": "2026. 12. 18. ~2027. 1. 29.",
    "start": "2026-12-18",
-   "remain": "40일",
+   "remain": "39일",
    "firstSeen": "2026-12-19"
   }
  ],
  "administrative": [
   {
-   "title": "전력계통 신뢰도 및 전기품질 유지기준 일부개정고시안 행정예고",
-   "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47996",
-   "ruleType": "고시",
+   "title": "병원급 가습기살균제피해관리센터 지정 및 운영 등에 관한 지침 제정안 행정예고",
+   "url": "https://opinion.lawmaking.go.kr/gcom/admpp/47984",
+   "ruleType": "지침",
    "org": "기후에너지환경부",
-   "notice": "제2026-1117호",
-   "period": "2026. 12. 17. ~ 2027. 1. 7.",
-   "start": "2026-12-17",
-   "firstSeen": "2026-12-17"
+   "notice": "제2026-1130호",
+   "period": "2026. 12. 21. ~ 2026. 12. 31.",
+   "start": "2026-12-21",
+   "firstSeen": "2026-12-21"
   }
  ],
  "laws": [],
  "rules": [],
  "newCount": {
   "legislative": 0,
-  "administrative": 0,
+  "administrative": 1,
   "laws": 0,
   "rules": 0
  }
