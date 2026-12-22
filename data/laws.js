@@ -1,8 +1,8 @@
 // 자동 생성 파일: tools/update_laws.py 가 매일 갱신합니다.
 window.LAW_DATA = {
- "updated": "2026-12-21",
- "from": "2026-12-18",
- "to": "2026-12-21",
+ "updated": "2026-12-22",
+ "from": "2026-12-19",
+ "to": "2026-12-22",
  "ahead": 7,
  "orgs": [
   "기후에너지환경부",
@@ -11,28 +11,16 @@ window.LAW_DATA = {
  ],
  "legislative": [
   {
-   "title": "건설 폐기물의 재활용촉진에 관한 법률 시행령 일부개정령안 입법예고",
-   "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90110",
+   "title": "기후위기 대응을 위한 탄소중립·녹색성장 기본법 시행령 일부개정령안 입법예고",
+   "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90116",
    "kind": "일부",
    "org": "기후에너지환경부",
    "lawType": "대통령령",
    "field": "환경",
-   "period": "2026. 12. 18. ~2027. 1. 29.",
-   "start": "2026-12-18",
-   "remain": "39일",
-   "firstSeen": "2026-12-19"
-  },
-  {
-   "title": "건설 폐기물의 재활용촉진에 관한 법률 시행규칙 일부개정령안 입법예고",
-   "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90038",
-   "kind": "일부",
-   "org": "기후에너지환경부",
-   "lawType": "부령",
-   "field": "환경",
-   "period": "2026. 12. 18. ~2027. 1. 29.",
-   "start": "2026-12-18",
-   "remain": "39일",
-   "firstSeen": "2026-12-19"
+   "period": "2026. 12. 22. ~2027. 2. 1.",
+   "start": "2026-12-22",
+   "remain": "41일",
+   "firstSeen": "2026-12-22"
   }
  ],
  "administrative": [
@@ -50,8 +38,8 @@ window.LAW_DATA = {
  "laws": [],
  "rules": [],
  "newCount": {
-  "legislative": 0,
-  "administrative": 1,
+  "legislative": 1,
+  "administrative": 0,
   "laws": 0,
   "rules": 0
  }
