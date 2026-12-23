@@ -1,8 +1,8 @@
 // 자동 생성 파일: tools/update_laws.py 가 매일 갱신합니다.
 window.LAW_DATA = {
- "updated": "2026-12-22",
- "from": "2026-12-19",
- "to": "2026-12-22",
+ "updated": "2026-12-23",
+ "from": "2026-12-20",
+ "to": "2026-12-23",
  "ahead": 7,
  "orgs": [
   "기후에너지환경부",
@@ -19,7 +19,7 @@ window.LAW_DATA = {
    "field": "환경",
    "period": "2026. 12. 22. ~2027. 2. 1.",
    "start": "2026-12-22",
-   "remain": "41일",
+   "remain": "40일",
    "firstSeen": "2026-12-22"
   }
  ],
@@ -38,7 +38,7 @@ window.LAW_DATA = {
  "laws": [],
  "rules": [],
  "newCount": {
-  "legislative": 1,
+  "legislative": 0,
   "administrative": 0,
   "laws": 0,
   "rules": 0
