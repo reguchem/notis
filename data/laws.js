@@ -1,28 +1,15 @@
 // 자동 생성 파일: tools/update_laws.py 가 매일 갱신합니다.
 window.LAW_DATA = {
- "updated": "2027-01-01",
- "from": "2026-12-29",
- "to": "2027-01-01",
+ "updated": "2027-01-02",
+ "from": "2026-12-30",
+ "to": "2027-01-02",
  "ahead": 7,
  "orgs": [
   "기후에너지환경부",
   "화학물질안전원",
   "국립환경과학원"
  ],
- "legislative": [
-  {
-   "title": "폐기물의 국가 간 이동 및 그 처리에 관한 법률 시행령 일부개정령안 입법예고",
-   "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/90170",
-   "kind": "일부",
-   "org": "기후에너지환경부",
-   "lawType": "대통령령",
-   "field": "환경",
-   "period": "2026. 12. 29. ~2027. 1. 20.",
-   "start": "2026-12-29",
-   "remain": "19일",
-   "firstSeen": "2026-12-29"
-  }
- ],
+ "legislative": [],
  "administrative": [
   {
    "title": "생활계 유해 폐기물처리계획 수립 및 평가 등에 관한 지침 개정안 행정예고",
